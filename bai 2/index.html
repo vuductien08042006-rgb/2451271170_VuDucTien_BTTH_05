@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Công Việc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>QUẢN LÝ CÔNG VIỆC CÁ NHÂN</h1>
+
+        <button id="btnAdd" class="btn btn-add">
+            + Thêm Công Việc
+        </button>
+
+        <div id="message"></div>
+
+        <div class="summary">
+            <div>Tổng công việc: <span id="totalTasks">0</span></div>
+            <div>Đã hoàn thành: <span id="completedTasks">0</span></div>
+            <div>Chưa hoàn thành: <span id="pendingTasks">0</span></div>
+        </div>
+
+        <div id="taskList" class="task-list"></div>
+
+    </div>
+
+    <!-- Modal -->
+
+    <div id="modal" class="modal">
+
+        <div class="modal-content">
+
+            <h2 id="formTitle">
+                Thêm Công Việc
+            </h2>
+
+            <form id="taskForm">
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Tiêu đề công việc"
+                    required>
+
+                <textarea
+                    id="description"
+                    placeholder="Mô tả"></textarea>
+
+                <input
+                    type="date"
+                    id="deadline"
+                    required>
+
+                <select id="priority">
+                    <option value="Thấp">Thấp</option>
+                    <option value="Trung Bình">Trung Bình</option>
+                    <option value="Cao">Cao</option>
+                </select>
+
+                <div class="form-buttons">
+
+                    <button
+                        type="submit"
+                        class="btn btn-save">
+                        Lưu
+                    </button>
+
+                    <button
+                        type="button"
+                        id="btnClose"
+                        class="btn btn-cancel">
+                        Hủy
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
